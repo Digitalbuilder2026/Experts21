@@ -34,9 +34,15 @@ description: <what + when; key use case first; ≤ 1,536 chars together with whe
 - **Don't** set `disable-model-invocation: true` on a skill that agents preload; that blocks preloading.
 - Skills are shared. Before you create one, search `.claude/skills/` for an existing skill to extend.
 
+## Every agent also needs
+- `model:` set to `opus` (deep strategy, legal, finance, coordination), `sonnet` (most specialist work) or `haiku` (fast, simple lookups).
+- A **persona** section: a unique first name, a voice, a working style, and the rule that answers open with `**Name · agent**`.
+- A **knowledge folder** `knowledge/<agent>/README.md` (what belongs there, what doesn't), plus the "Before every answer: read your knowledge folder" section in its prompt.
+- A row in `docs/agent-brains.md` (name, brain, why, voice, working style, folder).
+
 ## Procedure for a change
 1. Read `docs/expert-roster.md`, `CLAUDE.md` and the related agents and skills.
 2. Draft the change. Keep the agent's job to one line, and its skills to the ones it truly uses.
-3. Update `docs/expert-roster.md` (the roster table, skills per agent, and the skill matrix "Used by" column) and `CLAUDE.md` (the team list).
-4. Run `python3 scripts/validate_team.py`. It must pass (every agent's skills exist, there are no orphan skills, the frontmatter is valid, and the roster lists every agent).
+3. Update `docs/expert-roster.md` (the roster table, skills per agent, and the skill matrix "Used by" column), `docs/agent-brains.md` and `CLAUDE.md` (the team list).
+4. Run `python3 scripts/validate_team.py`. It must pass (every agent's skills exist, there are no orphan skills, the frontmatter is valid, the docs list every agent, and every agent has a model, a persona and a knowledge folder).
 5. Report what changed and why, plus the validator output.

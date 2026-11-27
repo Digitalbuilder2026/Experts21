@@ -30,4 +30,5 @@ Research date: 2026-11-27. Product facts (Claude Design, Netlify) change quickly
 | 11 | [risks-and-open-questions.md](11-risks-and-open-questions.md) | Risks, **owner decisions (2026-11-27)**, what is still open | Everyone |
 | 12 | [sources.md](12-sources.md) | Sources and their verification status | Everyone |
 | ★ | [how-to-talk-to-your-experts.md](how-to-talk-to-your-experts.md) | Example prompts: one expert, the whole team, multi-expert questions | Everyone |
+| ★ | [agent-brains.md](agent-brains.md) | Each agent's model (opus / sonnet / haiku) and why, its persona, and its knowledge folder | Everyone |
 | ★ | [expert-roster.md](expert-roster.md) | Full advisory + build expert roster (one-line jobs) and the shared skill matrix | Orchestrator, consultant |

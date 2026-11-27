@@ -6,7 +6,8 @@ Checks the rules from the Claude Code subagent and skill docs that matter for th
 - only documented frontmatter fields are used (unknown fields are silently ignored by Claude Code)
 - every skill an agent preloads exists and doesn't set disable-model-invocation
 - every skill is used by at least one agent; at most 32 preloaded skills per agent
-- the team size is between 10 and 50; every agent appears in docs/expert-roster.md and CLAUDE.md
+- the team size is between 10 and 50; every agent appears in docs/expert-roster.md, docs/agent-brains.md and CLAUDE.md
+- every agent has a model, a unique persona first name, and a knowledge/<agent>/README.md it is told to read
 Exit code 0 = pass, 1 = errors.
 """
 import pathlib, re, sys
@@ -83,10 +84,25 @@ for f in sorted((ROOT / ".claude/agents").glob("*.md")):
     if len(f.read_text(encoding="utf-8").split("---", 2)[-1].strip()) < 200: warnings.append(f"{f}: very short system prompt")
     agents[name] = fm
 
+MODELS = {"opus", "sonnet", "haiku", "fable", "inherit"}
+first_names = {}
+for name, fm in agents.items():
+    m = str(fm.get("model", ""))
+    if not (m in MODELS or m.startswith("claude-")): errors.append(f"agent '{name}': model '{m}' missing or not opus/sonnet/haiku")
+    body = (ROOT / ".claude/agents" / f"{name}.md").read_text(encoding="utf-8")
+    if not (ROOT / "knowledge" / name / "README.md").exists(): errors.append(f"agent '{name}': knowledge/{name}/README.md missing")
+    if f"knowledge/{name}/" not in body: errors.append(f"agent '{name}': prompt does not tell it to read knowledge/{name}/")
+    mm = re.search(r"You are \*\*([A-Z][a-z]+)\*\*", body)
+    if not mm: errors.append(f"agent '{name}': no persona first name ('You are **Name**')")
+    elif mm.group(1) in first_names: errors.append(f"agent '{name}': first name {mm.group(1)} already used by {first_names[mm.group(1)]}")
+    else: first_names[mm.group(1)] = name
+for k in sorted((ROOT / "knowledge").glob("*/")) if (ROOT / "knowledge").exists() else []:
+    if k.name not in agents: warnings.append(f"knowledge/{k.name}/ has no matching agent")
+
 for s in skills:
     if s not in used: errors.append(f"skill '{s}' is not used by any agent")
 if not 10 <= len(agents) <= 50: errors.append(f"team size {len(agents)} is outside 10-50")
-for doc in ("docs/expert-roster.md", "CLAUDE.md"):
+for doc in ("docs/expert-roster.md", "docs/agent-brains.md", "CLAUDE.md"):
     p = ROOT / doc
     text = p.read_text(encoding="utf-8") if p.exists() else ""
     if not text: errors.append(f"{doc} is missing")

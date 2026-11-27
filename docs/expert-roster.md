@@ -10,6 +10,8 @@ It reflects the owner decisions of 2026-11-27 (`docs/11-risks-and-open-questions
 - **no LLM feature**, so there is no prompt-engineering or LLM-ops role, and Claude usage is only a cost line for finance-analyst;
 - React; Netlify team **Digitalbuilder2026**; ship both the Classroom and Cleaned models.
 
+Brains (models), personas and knowledge folders for every agent: `docs/agent-brains.md`.
+
 **Tiers:** *Core* agents build and own deliverables. *Advisory* agents are read-only reviewers consulted at gates or by the orchestrator.
 Two coordination agents sit on top: **orchestrator** (any question → combined expert answer) and **team-builder** (the meta agent that creates and improves agents and skills).
 
