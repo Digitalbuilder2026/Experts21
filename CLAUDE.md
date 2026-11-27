@@ -69,6 +69,7 @@ The full roster, skills per agent and skill matrix are in `docs/expert-roster.md
 - `team-builder` (Core): Creates new expert agents and skills and improves existing ones, keeping the roster, CLAUDE.md and the validator in sync.
 
 ## How to use the team
+Example prompts are in `docs/how-to-talk-to-your-experts.md`.
 - **Ask the whole team anything (recommended):** run the session as the orchestrator, so it can spawn experts directly:
   ```bash
   claude --agent orchestrator
