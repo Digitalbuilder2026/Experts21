@@ -31,8 +31,9 @@ These features map one-to-one onto notebook STEPs 6 to 10, so the app matches wh
   the cosine math (`04-architecture.md`).
 - **Small payload.** There are about 6.6K vocabulary words × 100 dimensions. That is about 2.6 MB as float32, or about
   0.66 MB as int8. Easy to serve.
-- **No secrets in the client.** Any LLM feature goes through a Netlify Function with `ANTHROPIC_API_KEY` stored as a
-  Netlify environment variable (`09-claude-api-integration.md`).
+- **No LLM feature** (owner decision, 2026-11-27). No Claude API calls, no API keys, and no Netlify Functions in scope.
+- **Decisions are recorded** in `11-risks-and-open-questions.md`: primary ICP = students (A); React; Netlify team Digitalbuilder2026;
+  ship both the Classroom and Cleaned models.
 - **Reproducible.** Keep `seed=42` and `workers=1` (as in the notebook), and pin package versions.
 - **Fix known data flaws** before shipping (`01-source-analysis.md` §4): Gutenberg boilerplate, one line counted as one
   sentence, and accented tokens.
@@ -44,6 +45,6 @@ These features map one-to-one onto notebook STEPs 6 to 10, so the app matches wh
 - [ ] Claude Design prototype approved, then handed off to Claude Code
 - [ ] Repo on GitHub with app, pipeline, docs, and CI; `main` is green
 - [ ] Netlify production URL live, with deploy previews on PRs
-- [ ] At least one NLP enhancement live (recommended: character co-occurrence network plus passage search, see `08`)
+- [ ] NLP enhancement live: character co-occurrence network + emotion arc (v1.1), then semantic passage search (v1.2), see `08`
 - [ ] Lighthouse: Performance ≥ 90 and Accessibility ≥ 95 on mobile; works at 360 px width
 - [ ] README explains the model, its limits, and how to retrain

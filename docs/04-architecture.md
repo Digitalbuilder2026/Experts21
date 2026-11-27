@@ -6,7 +6,6 @@
  ─────────────────────────────────             ─────────────────                  ───────────────────────────
  pg2600.txt ─► clean ─► train (gensim) ─►      /data/*.json, *.bin   ───────►     load vectors (lazy, cached)
              NER / network / passages ─►       static SPA (Vite build)            cosine top-k, analogy, PCA coords
-                                               /api/* Netlify Functions (TS) ◄──  optional LLM explain / ask
 ```
 **Why:** Netlify Functions support only TS, JS and Go (no Python), and the model is tiny. Precomputing gives zero cold starts,
 free hosting, and offline-capable pages. A Python serverless backend (Render, Fly, HF Spaces) is **not needed** for v1.
@@ -15,7 +14,7 @@ free hosting, and offline-capable pages. A Python serverless backend (Render, Fl
 | Layer | Choice | Reason |
 |---|---|---|
 | Build | **Vite + TypeScript** | Fast; static output in `dist/`; Netlify detects it |
-| UI | **React 18** (or Svelte if the design handoff prefers it) | Claude Design handoffs usually target React; easy for agents |
+| UI | **React 18** (owner decision) | Fits the Claude Design handoff best |
 | Charts | **D3** (scatter, heatmap, force graph) or Observable Plot | Full control and accessibility hooks |
 | Styles | CSS variables from the design tokens (+ optional Tailwind) | Matches `/design-sync` |
 | State | URL query params (`?w=war&cmp=peace&tab=compare`) | Shareability (an ICP requirement) |

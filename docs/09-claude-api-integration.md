@@ -1,4 +1,7 @@
-# 09: Optional LLM Feature (Claude API via Netlify Function)
+# 09: LLM Feature (Claude API via Netlify Function): NOT IN SCOPE
+
+> **Owner decision (2026-11-27): do not ship an LLM feature.** This file is kept only as reference in case that decision is revisited.
+> No agent should build anything in it.
 
 Use this only for roadmap items such as "Explain this result" or "Ask the book" (`08` #7). The core app needs no LLM.
 

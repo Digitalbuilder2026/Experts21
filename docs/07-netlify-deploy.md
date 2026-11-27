@@ -3,7 +3,7 @@
 ## 1. Three ways to connect (pick **A**)
 | Option | How | When |
 |---|---|---|
-| **A. Git-based continuous deployment** | Netlify UI → Add new project → Import from GitHub → `digitalbuilder2026/experts21`, branch `main` | **Production.** Every merge deploys; PRs get Deploy Previews |
+| **A. Git-based continuous deployment** | Netlify team **Digitalbuilder2026** → Add new project → Import from GitHub → `digitalbuilder2026/experts21`, branch `main` | **Production.** Every merge deploys; PRs get Deploy Previews |
 | B. Netlify CLI from Claude Code | `npx netlify@latest init` (signs in, installs Netlify agent skills, adds the Netlify MCP server, links the folder), then `netlify deploy` (draft) or `netlify deploy --prod` | First setup, manual drafts |
 | C. Netlify MCP server | `claude mcp add --transport http netlify https://mcp.netlify.com/mcp` | Lets agents create projects, set env vars, and read deploy logs |
 
@@ -43,7 +43,7 @@ Other notes:
 ```
 Use versioned data paths (`/data/v1/…`) so the immutable cache is safe.
 
-## 3. Functions (only if the LLM feature is built, see `09`)
+## 3. Functions (not needed: the owner decided against an LLM feature; kept for reference)
 - Languages: **TypeScript, JavaScript and Go only**. The default directory is `netlify/functions/`. The modern signature is
   `export default async (req: Request, context: Context) => Response`, with `export const config: Config = { path: "/api/explain" }`.
 - Environment variables: set them in the Netlify UI, CLI (`netlify env:set ANTHROPIC_API_KEY …`) or API, and read them with `process.env`. Mark them as secret, and scope them to Functions.
