@@ -1,0 +1,21 @@
+# 11: Risks and Open Questions
+
+## Risks
+| ID | Risk | Likelihood | Impact | Mitigation |
+|---|---|---|---|---|
+| R1 | The standalone claude.ai/design closes on **2026-12-14** | Certain | Med | Work in Claude chat/Artifacts or Claude Code `/design`; move any existing standalone projects or design systems before then |
+| R2 | Netlify MCP not authorized in the agent session | High | Low | Owner connects it in the claude.ai connector settings, or use Git-based deploy (option A, `07`) |
+| R3 | Numbers drift from the notebook (gensim/numpy versions, threads) | Med | Med | Pin versions, `workers=1`, `PYTHONHASHSEED=0`, parity tests with tolerance |
+| R4 | Users over-trust similarity scores (e.g. war≈peace "means" similar) | High | Med | Explainer copy, Why? passages, low-confidence flags |
+| R5 | Project Gutenberg license/trademark when redistributing the text | Med | Med | Strip all PG headers, footers and branding from redistributed text (the PG license permits this), or keep the full license. Credit the Maude translation |
+| R6 | NER alias errors in the character network | High | Med | Curated alias table + manual review of the top 60 characters |
+| R7 | Payload too heavy on school networks | Low | Med | int8 vectors, lazy tabs, Transformers.js only on demand |
+| R8 | LLM cost or abuse if `/api/explain` ships | Med | Med | Rate limit, cache, `max_tokens` cap, feature flag |
+
+## Open questions for the owner
+1. Is the primary ICP **students (A)** or **Tolstoy readers (C)**? (Recommended: A, with C via the character network.)
+2. Which NLP enhancement counts as "the" deliverable? (Recommended: character network + emotion arc, then semantic search.)
+3. Ship the LLM feature at all? If so, which model (cost vs quality) and who pays for the API key?
+4. Netlify team/account and site name; custom domain?
+5. React or Svelte? (Default: React, which fits the Claude Design handoff best.)
+6. Keep the "Classroom" model exactly as in the notebook alongside the "Cleaned" model? (Recommended: yes.)
