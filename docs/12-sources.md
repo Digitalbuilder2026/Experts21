@@ -30,6 +30,12 @@ Accessed 2026-11-27. "Verified" means the page was read directly; "excerpt" mean
 ## Claude API
 - Claude API docs: https://platform.claude.com/docs (model IDs and parameter rules in `09` come from Anthropic's current SDK reference; re-check at build time)
 
+## Research papers
+Verified 2026-11-28 against the PDF itself (title page, tables 1-8).
+- Mikolov, T., Chen, K., Corrado, G., & Dean, J. (2013). *Efficient Estimation of Word Representations in Vector Space.* arXiv:1301.3781 [cs.CL] (version 3, 7 Sep 2013). https://arxiv.org/abs/1301.3781
+  Use: the origin of the Skip-gram architecture our models use (Fig. 1); the analogy test (§4, e.g. big : bigger :: small : smaller); and the trends that more data and more dimensions raise accuracy with diminishing returns (§4.2, Table 2: 24M to 783M training words).
+  Local copy: `knowledge/nlp-scientist/Efficient Estimation of Word Representations in Vector Space.pdf`. Summary by the nlp-scientist (Amara).
+
 ## Inputs
 - Project Gutenberg #2600, *War and Peace*: https://www.gutenberg.org/ebooks/2600 (license: https://www.gutenberg.org/policy/license.html)
 - Original notebook (Colab/GitHub): `Digitalbuilder2026/Intro-to-NLP/Build_Your_Own_Word2Vec_Final.ipynb`

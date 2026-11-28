@@ -19,6 +19,7 @@ Colab template "Build Your Own Word2Vec" (`DATASET="my_file"`, `MY_FILE="pg2600.
 - Training: `Word2Vec(vector_size=100, window=5, min_count=5, sg=1 (skip-gram), negative=5, epochs=5, workers=1, seed=42)`.
 - Saves and reloads `word2vec_my_file.model`, then explores neighbors, pair similarity, analogy, PCA plus heatmap,
   frequency "detective" checks, and a 5-vs-10-epoch experiment.
+- The Skip-gram architecture (`sg=1`) comes from Mikolov, Chen, Corrado & Dean (2013), arXiv:1301.3781; see `12-sources.md`.
 
 ## 3. Measured results (from the notebook outputs)
 | Item | Value |
