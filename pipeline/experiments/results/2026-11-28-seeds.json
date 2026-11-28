@@ -1,0 +1,2037 @@
+{
+ "seeds": [
+  42,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "settings": [
+  {
+   "arch": "skipgram",
+   "vector_size": 100,
+   "epochs": 5,
+   "metrics": {
+    "sim_war~peace": {
+     "mean": 0.7845,
+     "sd": 0.0218,
+     "min": 0.7644,
+     "max": 0.818,
+     "values": [
+      0.7959,
+      0.7946,
+      0.7646,
+      0.7694,
+      0.818,
+      0.7644
+     ]
+    },
+    "sim_war~victory": {
+     "mean": 0.8567,
+     "sd": 0.0185,
+     "min": 0.8277,
+     "max": 0.8809,
+     "values": [
+      0.8809,
+      0.86,
+      0.8661,
+      0.8277,
+      0.8617,
+      0.8436
+     ]
+    },
+    "sim_love~friendship": {
+     "mean": 0.8245,
+     "sd": 0.014,
+     "min": 0.8053,
+     "max": 0.8389,
+     "values": [
+      0.8389,
+      0.8265,
+      0.8053,
+      0.8314,
+      0.8356,
+      0.8091
+     ]
+    },
+    "sim_prince~princess": {
+     "mean": 0.4353,
+     "sd": 0.0239,
+     "min": 0.4049,
+     "max": 0.4672,
+     "values": [
+      0.4672,
+      0.4329,
+      0.4248,
+      0.4603,
+      0.4049,
+      0.422
+     ]
+    },
+    "sim_battle~soldier": {
+     "mean": 0.3333,
+     "sd": 0.0386,
+     "min": 0.2769,
+     "max": 0.3722,
+     "values": [
+      0.3452,
+      0.3562,
+      0.356,
+      0.2769,
+      0.3722,
+      0.2935
+     ]
+    },
+    "analogy_top1": {
+     "mean": 0.231,
+     "sd": 0.0213,
+     "min": 0.2045,
+     "max": 0.25,
+     "values": [
+      0.25,
+      0.2045,
+      0.2424,
+      0.2045,
+      0.25,
+      0.2348
+     ]
+    },
+    "analogy_top5": {
+     "mean": 0.4899,
+     "sd": 0.0383,
+     "min": 0.4242,
+     "max": 0.5303,
+     "values": [
+      0.4697,
+      0.5303,
+      0.5152,
+      0.4242,
+      0.4924,
+      0.5076
+     ]
+    },
+    "lexical_top1": {
+     "mean": 0.1592,
+     "sd": 0.0327,
+     "min": 0.1333,
+     "max": 0.2111,
+     "values": [
+      0.2111,
+      0.1333,
+      0.1889,
+      0.1444,
+      0.1444,
+      0.1333
+     ]
+    },
+    "base_c_top1": {
+     "mean": 0.1679,
+     "sd": 0.0552,
+     "min": 0.0833,
+     "max": 0.2576,
+     "values": [
+      0.2576,
+      0.1667,
+      0.0833,
+      0.1667,
+      0.1667,
+      0.1667
+     ]
+    },
+    "base_c_top5": {
+     "mean": 0.5278,
+     "sd": 0.068,
+     "min": 0.4167,
+     "max": 0.5833,
+     "values": [
+      0.5833,
+      0.5,
+      0.5833,
+      0.4167,
+      0.5833,
+      0.5
+     ]
+    },
+    "queen_rank": {
+     "mean": 55.5,
+     "sd": 74.9099,
+     "min": 3,
+     "max": 203,
+     "values": [
+      203,
+      3,
+      50,
+      24,
+      47,
+      6
+     ]
+    },
+    "train_seconds": {
+     "mean": 7.2983,
+     "sd": 0.4914,
+     "min": 6.85,
+     "max": 8.2,
+     "values": [
+      8.2,
+      7.41,
+      7.28,
+      7.15,
+      6.85,
+      6.9
+     ]
+    }
+   },
+   "stability": {
+    "war": {
+     "mean_jaccard": 0.316,
+     "min_jaccard": 0.176,
+     "max_jaccard": 0.429,
+     "mean_overlap_of_10": 4.73,
+     "unstable": true,
+     "pairs": 15
+    },
+    "peace": {
+     "mean_jaccard": 0.305,
+     "min_jaccard": 0.111,
+     "max_jaccard": 0.538,
+     "mean_overlap_of_10": 4.53,
+     "unstable": true,
+     "pairs": 15
+    },
+    "love": {
+     "mean_jaccard": 0.78,
+     "min_jaccard": 0.667,
+     "max_jaccard": 1.0,
+     "mean_overlap_of_10": 8.73,
+     "unstable": false,
+     "pairs": 15
+    },
+    "prince": {
+     "mean_jaccard": 0.451,
+     "min_jaccard": 0.333,
+     "max_jaccard": 0.818,
+     "mean_overlap_of_10": 6.13,
+     "unstable": true,
+     "pairs": 15
+    },
+    "emperor": {
+     "mean_jaccard": 0.681,
+     "min_jaccard": 0.538,
+     "max_jaccard": 0.818,
+     "mean_overlap_of_10": 8.07,
+     "unstable": false,
+     "pairs": 15
+    },
+    "soldier": {
+     "mean_jaccard": 0.44,
+     "min_jaccard": 0.333,
+     "max_jaccard": 0.538,
+     "mean_overlap_of_10": 6.07,
+     "unstable": true,
+     "pairs": 15
+    },
+    "moscow": {
+     "mean_jaccard": 0.552,
+     "min_jaccard": 0.429,
+     "max_jaccard": 0.667,
+     "mean_overlap_of_10": 7.07,
+     "unstable": false,
+     "pairs": 15
+    },
+    "napoleon": {
+     "mean_jaccard": 0.594,
+     "min_jaccard": 0.429,
+     "max_jaccard": 0.818,
+     "mean_overlap_of_10": 7.4,
+     "unstable": false,
+     "pairs": 15
+    }
+   },
+   "war_top1_by_seed": [
+    "victory",
+    "minister",
+    "minister",
+    "minister",
+    "victory",
+    "victory"
+   ],
+   "kmw_top1_by_seed": [
+    "debauchery",
+    "jesus",
+    "misfortunes",
+    "misfortunes",
+    "au",
+    "perónskaya"
+   ],
+   "kmw_queen_in_top5": 1,
+   "runs": [
+    {
+     "seed": 42,
+     "vocab": 6581,
+     "train_seconds": 8.2,
+     "sims": {
+      "war~peace": 0.7959036231040955,
+      "war~victory": 0.880865216255188,
+      "love~friendship": 0.8388691544532776,
+      "prince~princess": 0.46722665429115295,
+      "battle~soldier": 0.3451620042324066
+     },
+     "analogy_top1": 0.25,
+     "analogy_top5": 0.4697,
+     "lexical_top1": 0.2111,
+     "base_c_top1": 0.2576,
+     "base_c_top5": 0.5833,
+     "queen_rank": 203,
+     "kmw_top5": [
+      "debauchery",
+      "benefit",
+      "gracious",
+      "corrected",
+      "iván"
+     ],
+     "neighbors": {
+      "war": [
+       "victory",
+       "progress",
+       "beginning",
+       "point",
+       "minister",
+       "success",
+       "campaign",
+       "genius",
+       "revolution",
+       "battles"
+      ],
+      "peace": [
+       "definite",
+       "purpose",
+       "secret",
+       "useful",
+       "success",
+       "problem",
+       "hope",
+       "faith",
+       "connection",
+       "cause"
+      ],
+      "love": [
+       "pity",
+       "friendship",
+       "loving",
+       "happiness",
+       "sacrifice",
+       "future",
+       "reproach",
+       "sorrow",
+       "loved",
+       "feelings"
+      ],
+      "prince": [
+       "dmítrich",
+       "anatole",
+       "visitor",
+       "kurágin",
+       "bolkónski",
+       "ivánovich",
+       "doctor",
+       "governor",
+       "dessalles",
+       "coldly"
+      ],
+      "emperor": [
+       "alexander",
+       "kutúzov",
+       "napoleon",
+       "general",
+       "balashëv",
+       "bennigsen",
+       "duke",
+       "davout",
+       "report",
+       "barclay"
+      ],
+      "soldier": [
+       "hussar",
+       "servant",
+       "frenchman",
+       "timókhin",
+       "sergeant",
+       "officer",
+       "priest",
+       "captain",
+       "sword",
+       "comrade"
+      ],
+      "moscow": [
+       "petersburg",
+       "boguchárovo",
+       "headquarters",
+       "vílna",
+       "austerlitz",
+       "week",
+       "early",
+       "vienna",
+       "town",
+       "written"
+      ],
+      "napoleon": [
+       "kutúzov",
+       "emperor",
+       "alexander",
+       "murat",
+       "davout",
+       "bennigsen",
+       "advance",
+       "battle",
+       "army",
+       "rewards"
+      ]
+     },
+     "war_top1": "victory"
+    },
+    {
+     "seed": 1,
+     "vocab": 6581,
+     "train_seconds": 7.41,
+     "sims": {
+      "war~peace": 0.7945599555969238,
+      "war~victory": 0.8599709868431091,
+      "love~friendship": 0.8265282511711121,
+      "prince~princess": 0.4328678548336029,
+      "battle~soldier": 0.3561968505382538
+     },
+     "analogy_top1": 0.2045,
+     "analogy_top5": 0.5303,
+     "lexical_top1": 0.1333,
+     "base_c_top1": 0.1667,
+     "base_c_top5": 0.5,
+     "queen_rank": 3,
+     "kmw_top5": [
+      "jesus",
+      "mr",
+      "queen",
+      "misfortunes",
+      "femme"
+     ],
+     "neighbors": {
+      "war": [
+       "minister",
+       "victory",
+       "progress",
+       "campaign",
+       "council",
+       "science",
+       "defeat",
+       "conclusion",
+       "conception",
+       "information"
+      ],
+      "peace": [
+       "therefore",
+       "reign",
+       "hope",
+       "useful",
+       "secret",
+       "faith",
+       "essential",
+       "complete",
+       "definite",
+       "purpose"
+      ],
+      "love": [
+       "pity",
+       "future",
+       "happiness",
+       "friendship",
+       "reproach",
+       "loving",
+       "sacrifice",
+       "loved",
+       "shame",
+       "grief"
+      ],
+      "prince": [
+       "bolkónski",
+       "dmítrich",
+       "kurágin",
+       "governor",
+       "anatole",
+       "alpátych",
+       "speránski",
+       "doctor",
+       "visitor",
+       "wife"
+      ],
+      "emperor": [
+       "alexander",
+       "kutúzov",
+       "balashëv",
+       "bennigsen",
+       "napoleon",
+       "general",
+       "report",
+       "duke",
+       "marshal",
+       "bonaparte"
+      ],
+      "soldier": [
+       "servant",
+       "hussar",
+       "officer",
+       "dog",
+       "timókhin",
+       "sergeant",
+       "priest",
+       "frenchman",
+       "ilyín",
+       "lad"
+      ],
+      "moscow": [
+       "petersburg",
+       "boguchárovo",
+       "estate",
+       "early",
+       "vílna",
+       "headquarters",
+       "town",
+       "austerlitz",
+       "summer",
+       "abandonment"
+      ],
+      "napoleon": [
+       "kutúzov",
+       "alexander",
+       "murat",
+       "army",
+       "emperor",
+       "bonaparte",
+       "advance",
+       "final",
+       "war",
+       "bennigsen"
+      ]
+     },
+     "war_top1": "minister"
+    },
+    {
+     "seed": 2,
+     "vocab": 6581,
+     "train_seconds": 7.28,
+     "sims": {
+      "war~peace": 0.7646021246910095,
+      "war~victory": 0.8661145567893982,
+      "love~friendship": 0.8053168654441833,
+      "prince~princess": 0.42476344108581543,
+      "battle~soldier": 0.355960875749588
+     },
+     "analogy_top1": 0.2424,
+     "analogy_top5": 0.5152,
+     "lexical_top1": 0.1889,
+     "base_c_top1": 0.0833,
+     "base_c_top5": 0.5833,
+     "queen_rank": 50,
+     "kmw_top5": [
+      "misfortunes",
+      "sending",
+      "enchanting",
+      "kingdom",
+      "brave"
+     ],
+     "neighbors": {
+      "war": [
+       "minister",
+       "victory",
+       "nations",
+       "point",
+       "council",
+       "campaign",
+       "revolution",
+       "beginning",
+       "essential",
+       "capital"
+      ],
+      "peace": [
+       "secret",
+       "faith",
+       "useful",
+       "therefore",
+       "mankind",
+       "chance",
+       "rule",
+       "freedom",
+       "essential",
+       "reign"
+      ],
+      "love": [
+       "sorrow",
+       "happiness",
+       "future",
+       "pity",
+       "loved",
+       "loving",
+       "feelings",
+       "friendship",
+       "sacrifice",
+       "reproach"
+      ],
+      "prince": [
+       "bolkónski",
+       "dmítrich",
+       "governor",
+       "borís",
+       "kurágin",
+       "visitor",
+       "doctor",
+       "anatole",
+       "coldly",
+       "dessalles"
+      ],
+      "emperor": [
+       "kutúzov",
+       "alexander",
+       "bennigsen",
+       "napoleon",
+       "balashëv",
+       "general",
+       "murat",
+       "duke",
+       "report",
+       "bonaparte"
+      ],
+      "soldier": [
+       "hussar",
+       "sergeant",
+       "frenchman",
+       "riding",
+       "officer",
+       "englishman",
+       "servant",
+       "captain",
+       "timókhin",
+       "orderly"
+      ],
+      "moscow": [
+       "headquarters",
+       "boguchárovo",
+       "petersburg",
+       "vílna",
+       "town",
+       "week",
+       "early",
+       "paris",
+       "smolénsk",
+       "vyázma"
+      ],
+      "napoleon": [
+       "alexander",
+       "kutúzov",
+       "murat",
+       "bennigsen",
+       "davout",
+       "bonaparte",
+       "emperor",
+       "advance",
+       "personally",
+       "battle"
+      ]
+     },
+     "war_top1": "minister"
+    },
+    {
+     "seed": 3,
+     "vocab": 6581,
+     "train_seconds": 7.15,
+     "sims": {
+      "war~peace": 0.7694136500358582,
+      "war~victory": 0.8277204632759094,
+      "love~friendship": 0.8314343690872192,
+      "prince~princess": 0.46027255058288574,
+      "battle~soldier": 0.2768633961677551
+     },
+     "analogy_top1": 0.2045,
+     "analogy_top5": 0.4242,
+     "lexical_top1": 0.1444,
+     "base_c_top1": 0.1667,
+     "base_c_top5": 0.4167,
+     "queen_rank": 24,
+     "kmw_top5": [
+      "misfortunes",
+      "ivánovna",
+      "chère",
+      "zat",
+      "dieu"
+     ],
+     "neighbors": {
+      "war": [
+       "minister",
+       "progress",
+       "science",
+       "campaign",
+       "genius",
+       "loss",
+       "victory",
+       "glory",
+       "russia",
+       "political"
+      ],
+      "peace": [
+       "hope",
+       "independent",
+       "faith",
+       "chance",
+       "useful",
+       "doubt",
+       "inevitable",
+       "inevitability",
+       "difficulties",
+       "mankind"
+      ],
+      "love": [
+       "happiness",
+       "pity",
+       "sorrow",
+       "friendship",
+       "future",
+       "reproach",
+       "sacrifice",
+       "loving",
+       "law",
+       "loved"
+      ],
+      "prince": [
+       "bolkónski",
+       "dmítrich",
+       "doctor",
+       "kurágin",
+       "alpátych",
+       "dessalles",
+       "andrew",
+       "letter",
+       "speránski",
+       "governor"
+      ],
+      "emperor": [
+       "kutúzov",
+       "alexander",
+       "napoleon",
+       "general",
+       "report",
+       "bennigsen",
+       "duke",
+       "balashëv",
+       "marshal",
+       "war"
+      ],
+      "soldier": [
+       "hussar",
+       "officer",
+       "servant",
+       "sergeant",
+       "lad",
+       "indicating",
+       "timókhin",
+       "colonel",
+       "comrade",
+       "lady"
+      ],
+      "moscow": [
+       "town",
+       "petersburg",
+       "week",
+       "boguchárovo",
+       "estate",
+       "early",
+       "tarútino",
+       "headquarters",
+       "vílna",
+       "vyázma"
+      ],
+      "napoleon": [
+       "kutúzov",
+       "alexander",
+       "emperor",
+       "murat",
+       "davout",
+       "bonaparte",
+       "battle",
+       "bennigsen",
+       "final",
+       "balashëv"
+      ]
+     },
+     "war_top1": "minister"
+    },
+    {
+     "seed": 4,
+     "vocab": 6581,
+     "train_seconds": 6.85,
+     "sims": {
+      "war~peace": 0.817976713180542,
+      "war~victory": 0.8617405295372009,
+      "love~friendship": 0.8355702757835388,
+      "prince~princess": 0.4049146771430969,
+      "battle~soldier": 0.37222495675086975
+     },
+     "analogy_top1": 0.25,
+     "analogy_top5": 0.4924,
+     "lexical_top1": 0.1444,
+     "base_c_top1": 0.1667,
+     "base_c_top5": 0.5833,
+     "queen_rank": 47,
+     "kmw_top5": [
+      "au",
+      "zat",
+      "consult",
+      "revoir",
+      "kirílovich"
+     ],
+     "neighbors": {
+      "war": [
+       "victory",
+       "minister",
+       "glory",
+       "beginning",
+       "political",
+       "point",
+       "results",
+       "progress",
+       "revolution",
+       "cause"
+      ],
+      "peace": [
+       "secret",
+       "chance",
+       "faith",
+       "useful",
+       "mankind",
+       "difficulties",
+       "reign",
+       "otherwise",
+       "independent",
+       "essential"
+      ],
+      "love": [
+       "pity",
+       "sacrifice",
+       "loving",
+       "friendship",
+       "sorrow",
+       "happiness",
+       "future",
+       "reproach",
+       "loved",
+       "heart"
+      ],
+      "prince": [
+       "bolkónski",
+       "dmítrich",
+       "doctor",
+       "kurágin",
+       "vicomte",
+       "bilíbin",
+       "borís",
+       "andrew",
+       "ivánovich",
+       "visitor"
+      ],
+      "emperor": [
+       "alexander",
+       "kutúzov",
+       "balashëv",
+       "general",
+       "report",
+       "governor",
+       "news",
+       "bennigsen",
+       "napoleon",
+       "marshal"
+      ],
+      "soldier": [
+       "hussar",
+       "officer",
+       "servant",
+       "sergeant",
+       "lad",
+       "comrade",
+       "newcomer",
+       "zherkóv",
+       "timókhin",
+       "priest"
+      ],
+      "moscow": [
+       "petersburg",
+       "early",
+       "headquarters",
+       "town",
+       "boguchárovo",
+       "tarútino",
+       "country",
+       "week",
+       "vílna",
+       "departure"
+      ],
+      "napoleon": [
+       "alexander",
+       "kutúzov",
+       "davout",
+       "bonaparte",
+       "murat",
+       "bennigsen",
+       "balashëv",
+       "division",
+       "barclay",
+       "emperor"
+      ]
+     },
+     "war_top1": "victory"
+    },
+    {
+     "seed": 5,
+     "vocab": 6581,
+     "train_seconds": 6.9,
+     "sims": {
+      "war~peace": 0.7644239664077759,
+      "war~victory": 0.8436188101768494,
+      "love~friendship": 0.809106707572937,
+      "prince~princess": 0.4220178723335266,
+      "battle~soldier": 0.29348519444465637
+     },
+     "analogy_top1": 0.2348,
+     "analogy_top5": 0.5076,
+     "lexical_top1": 0.1333,
+     "base_c_top1": 0.1667,
+     "base_c_top5": 0.5,
+     "queen_rank": 6,
+     "kmw_top5": [
+      "perónskaya",
+      "jesus",
+      "sarcastically",
+      "kirílych",
+      "zat"
+     ],
+     "neighbors": {
+      "war": [
+       "victory",
+       "campaign",
+       "beginning",
+       "progress",
+       "science",
+       "minister",
+       "battle",
+       "russia",
+       "success",
+       "bonaparte"
+      ],
+      "peace": [
+       "therefore",
+       "mankind",
+       "reign",
+       "inevitability",
+       "secret",
+       "essential",
+       "useful",
+       "whatever",
+       "wars",
+       "inevitable"
+      ],
+      "love": [
+       "happiness",
+       "pity",
+       "sorrow",
+       "loving",
+       "future",
+       "reproach",
+       "sacrifice",
+       "friendship",
+       "loved",
+       "prayed"
+      ],
+      "prince": [
+       "bolkónski",
+       "kurágin",
+       "dmítrich",
+       "vicomte",
+       "letter",
+       "anatole",
+       "speránski",
+       "doctor",
+       "bilíbin",
+       "ironically"
+      ],
+      "emperor": [
+       "alexander",
+       "kutúzov",
+       "balashëv",
+       "report",
+       "general",
+       "duke",
+       "napoleon",
+       "bonaparte",
+       "adjutant",
+       "bennigsen"
+      ],
+      "soldier": [
+       "hussar",
+       "servant",
+       "frenchman",
+       "officer",
+       "lad",
+       "timókhin",
+       "coachman",
+       "civilian",
+       "lieutenant",
+       "captain"
+      ],
+      "moscow": [
+       "town",
+       "petersburg",
+       "headquarters",
+       "early",
+       "boguchárovo",
+       "country",
+       "summer",
+       "vílna",
+       "tarútino",
+       "estate"
+      ],
+      "napoleon": [
+       "kutúzov",
+       "alexander",
+       "murat",
+       "bonaparte",
+       "davout",
+       "balashëv",
+       "battle",
+       "emperor",
+       "bennigsen",
+       "army"
+      ]
+     },
+     "war_top1": "victory"
+    }
+   ]
+  },
+  {
+   "arch": "skipgram",
+   "vector_size": 100,
+   "epochs": 10,
+   "metrics": {
+    "sim_war~peace": {
+     "mean": 0.6188,
+     "sd": 0.0203,
+     "min": 0.5966,
+     "max": 0.6419,
+     "values": [
+      0.6378,
+      0.6011,
+      0.5966,
+      0.6044,
+      0.6309,
+      0.6419
+     ]
+    },
+    "sim_war~victory": {
+     "mean": 0.6428,
+     "sd": 0.0191,
+     "min": 0.6193,
+     "max": 0.665,
+     "values": [
+      0.6567,
+      0.6571,
+      0.665,
+      0.6326,
+      0.626,
+      0.6193
+     ]
+    },
+    "sim_love~friendship": {
+     "mean": 0.6867,
+     "sd": 0.0185,
+     "min": 0.6535,
+     "max": 0.708,
+     "values": [
+      0.708,
+      0.6927,
+      0.6942,
+      0.6801,
+      0.6916,
+      0.6535
+     ]
+    },
+    "sim_prince~princess": {
+     "mean": 0.3659,
+     "sd": 0.0273,
+     "min": 0.3156,
+     "max": 0.3926,
+     "values": [
+      0.3926,
+      0.3764,
+      0.3557,
+      0.3784,
+      0.3156,
+      0.3764
+     ]
+    },
+    "sim_battle~soldier": {
+     "mean": 0.2329,
+     "sd": 0.047,
+     "min": 0.1841,
+     "max": 0.2858,
+     "values": [
+      0.1969,
+      0.2593,
+      0.2858,
+      0.1916,
+      0.2795,
+      0.1841
+     ]
+    },
+    "analogy_top1": {
+     "mean": 0.2967,
+     "sd": 0.0402,
+     "min": 0.25,
+     "max": 0.3485,
+     "values": [
+      0.2652,
+      0.25,
+      0.2955,
+      0.2803,
+      0.3409,
+      0.3485
+     ]
+    },
+    "analogy_top5": {
+     "mean": 0.4987,
+     "sd": 0.0399,
+     "min": 0.447,
+     "max": 0.5606,
+     "values": [
+      0.5,
+      0.4697,
+      0.4924,
+      0.447,
+      0.5606,
+      0.5227
+     ]
+    },
+    "lexical_top1": {
+     "mean": 0.2037,
+     "sd": 0.0453,
+     "min": 0.1556,
+     "max": 0.2556,
+     "values": [
+      0.1667,
+      0.1556,
+      0.2333,
+      0.1667,
+      0.2444,
+      0.2556
+     ]
+    },
+    "base_c_top1": {
+     "mean": 0.1048,
+     "sd": 0.0649,
+     "min": 0.0076,
+     "max": 0.1818,
+     "values": [
+      0.0909,
+      0.0076,
+      0.0909,
+      0.0833,
+      0.1742,
+      0.1818
+     ]
+    },
+    "base_c_top5": {
+     "mean": 0.4583,
+     "sd": 0.0874,
+     "min": 0.3333,
+     "max": 0.5833,
+     "values": [
+      0.3333,
+      0.4167,
+      0.5,
+      0.4167,
+      0.5833,
+      0.5
+     ]
+    },
+    "queen_rank": {
+     "mean": 15.3333,
+     "sd": 19.8057,
+     "min": 3,
+     "max": 55,
+     "values": [
+      55,
+      3,
+      14,
+      9,
+      5,
+      6
+     ]
+    },
+    "train_seconds": {
+     "mean": 13.6167,
+     "sd": 0.3402,
+     "min": 13.25,
+     "max": 13.96,
+     "values": [
+      13.85,
+      13.96,
+      13.96,
+      13.32,
+      13.25,
+      13.36
+     ]
+    }
+   },
+   "stability": {
+    "war": {
+     "mean_jaccard": 0.389,
+     "min_jaccard": 0.25,
+     "max_jaccard": 0.538,
+     "mean_overlap_of_10": 5.53,
+     "unstable": true,
+     "pairs": 15
+    },
+    "peace": {
+     "mean_jaccard": 0.32,
+     "min_jaccard": 0.176,
+     "max_jaccard": 0.429,
+     "mean_overlap_of_10": 4.8,
+     "unstable": true,
+     "pairs": 15
+    },
+    "love": {
+     "mean_jaccard": 0.546,
+     "min_jaccard": 0.429,
+     "max_jaccard": 0.818,
+     "mean_overlap_of_10": 7,
+     "unstable": false,
+     "pairs": 15
+    },
+    "prince": {
+     "mean_jaccard": 0.509,
+     "min_jaccard": 0.333,
+     "max_jaccard": 0.818,
+     "mean_overlap_of_10": 6.67,
+     "unstable": false,
+     "pairs": 15
+    },
+    "emperor": {
+     "mean_jaccard": 0.546,
+     "min_jaccard": 0.429,
+     "max_jaccard": 0.818,
+     "mean_overlap_of_10": 7,
+     "unstable": false,
+     "pairs": 15
+    },
+    "soldier": {
+     "mean_jaccard": 0.474,
+     "min_jaccard": 0.333,
+     "max_jaccard": 0.667,
+     "mean_overlap_of_10": 6.33,
+     "unstable": true,
+     "pairs": 15
+    },
+    "moscow": {
+     "mean_jaccard": 0.681,
+     "min_jaccard": 0.538,
+     "max_jaccard": 0.818,
+     "mean_overlap_of_10": 8.07,
+     "unstable": false,
+     "pairs": 15
+    },
+    "napoleon": {
+     "mean_jaccard": 0.527,
+     "min_jaccard": 0.429,
+     "max_jaccard": 0.667,
+     "mean_overlap_of_10": 6.87,
+     "unstable": false,
+     "pairs": 15
+    }
+   },
+   "war_top1_by_seed": [
+    "progress",
+    "campaign",
+    "oldenburg",
+    "oldenburg",
+    "oldenburg",
+    "oldenburg"
+   ],
+   "kmw_top1_by_seed": [
+    "rome",
+    "jesus",
+    "rome",
+    "rome",
+    "rome",
+    "des"
+   ],
+   "kmw_queen_in_top5": 2,
+   "runs": [
+    {
+     "seed": 42,
+     "vocab": 6581,
+     "train_seconds": 13.85,
+     "sims": {
+      "war~peace": 0.6378191113471985,
+      "war~victory": 0.65668785572052,
+      "love~friendship": 0.7079570293426514,
+      "prince~princess": 0.3925832509994507,
+      "battle~soldier": 0.1969018280506134
+     },
+     "analogy_top1": 0.2652,
+     "analogy_top5": 0.5,
+     "lexical_top1": 0.1667,
+     "base_c_top1": 0.0909,
+     "base_c_top5": 0.3333,
+     "queen_rank": 55,
+     "kmw_top5": [
+      "rome",
+      "des",
+      "du",
+      "les",
+      "dieu"
+     ],
+     "neighbors": {
+      "war": [
+       "progress",
+       "wars",
+       "campaign",
+       "describing",
+       "oldenburg",
+       "victory",
+       "berëzina",
+       "paris",
+       "revolution",
+       "impending"
+      ],
+      "peace": [
+       "definite",
+       "consolation",
+       "improvement",
+       "virtuous",
+       "sufficient",
+       "independent",
+       "problem",
+       "regeneration",
+       "solution",
+       "intervention"
+      ],
+      "love": [
+       "friendship",
+       "earthly",
+       "bliss",
+       "pity",
+       "thee",
+       "hate",
+       "madly",
+       "loves",
+       "prayed",
+       "loving"
+      ],
+      "prince": [
+       "andrew",
+       "dmítrich",
+       "bolkónski",
+       "kurágin",
+       "vasíli",
+       "ivánovich",
+       "dessalles",
+       "coldly",
+       "tutor",
+       "reluctantly"
+      ],
+      "emperor": [
+       "alexander",
+       "balashëv",
+       "francis",
+       "bennigsen",
+       "imperial",
+       "majesty",
+       "duke",
+       "tsarévich",
+       "sovereign",
+       "mack"
+      ],
+      "soldier": [
+       "hussar",
+       "frenchman",
+       "timókhin",
+       "lad",
+       "newcomer",
+       "guardsman",
+       "calf",
+       "dragoon",
+       "sword",
+       "dog"
+      ],
+      "moscow": [
+       "boguchárovo",
+       "vílna",
+       "smolénsk",
+       "petersburg",
+       "city",
+       "country",
+       "ryazán",
+       "vyázma",
+       "braunau",
+       "town"
+      ],
+      "napoleon": [
+       "kutúzov",
+       "davout",
+       "murat",
+       "alexander",
+       "balashëv",
+       "division",
+       "paulucci",
+       "rewards",
+       "demand",
+       "emperor"
+      ]
+     },
+     "war_top1": "progress"
+    },
+    {
+     "seed": 1,
+     "vocab": 6581,
+     "train_seconds": 13.96,
+     "sims": {
+      "war~peace": 0.6011326909065247,
+      "war~victory": 0.6571176052093506,
+      "love~friendship": 0.6926739811897278,
+      "prince~princess": 0.3763597905635834,
+      "battle~soldier": 0.2592804729938507
+     },
+     "analogy_top1": 0.25,
+     "analogy_top5": 0.4697,
+     "lexical_top1": 0.1556,
+     "base_c_top1": 0.0076,
+     "base_c_top5": 0.4167,
+     "queen_rank": 3,
+     "kmw_top5": [
+      "jesus",
+      "rome",
+      "queen",
+      "gérard",
+      "les"
+     ],
+     "neighbors": {
+      "war": [
+       "campaign",
+       "oldenburg",
+       "progress",
+       "defeat",
+       "discussion",
+       "minister",
+       "sovereigns",
+       "difficulties",
+       "cabinet",
+       "wars"
+      ],
+      "peace": [
+       "solution",
+       "hope",
+       "mortal",
+       "otherwise",
+       "consolation",
+       "problem",
+       "england",
+       "reign",
+       "improvement",
+       "doubted"
+      ],
+      "love": [
+       "friendship",
+       "earthly",
+       "loved",
+       "loves",
+       "pity",
+       "thee",
+       "bliss",
+       "passionately",
+       "charm",
+       "christian"
+      ],
+      "prince": [
+       "andrew",
+       "bolkónski",
+       "dmítrich",
+       "vasíli",
+       "kurágin",
+       "speránski",
+       "reluctantly",
+       "frenchwoman",
+       "ironically",
+       "dessalles"
+      ],
+      "emperor": [
+       "balashëv",
+       "alexander",
+       "mack",
+       "duke",
+       "sovereign",
+       "tsarévich",
+       "francis",
+       "kutúzov",
+       "latter",
+       "cornet"
+      ],
+      "soldier": [
+       "hussar",
+       "lad",
+       "officer",
+       "frenchman",
+       "dragoon",
+       "newcomer",
+       "timókhin",
+       "servant",
+       "milorádovich",
+       "guardsman"
+      ],
+      "moscow": [
+       "city",
+       "boguchárovo",
+       "vílna",
+       "smolénsk",
+       "town",
+       "vyázma",
+       "ryazán",
+       "abandonment",
+       "estate",
+       "petersburg"
+      ],
+      "napoleon": [
+       "kutúzov",
+       "davout",
+       "murat",
+       "alexander",
+       "balashëv",
+       "thiers",
+       "paulucci",
+       "bonaparte",
+       "formínsk",
+       "executed"
+      ]
+     },
+     "war_top1": "campaign"
+    },
+    {
+     "seed": 2,
+     "vocab": 6581,
+     "train_seconds": 13.96,
+     "sims": {
+      "war~peace": 0.5965580344200134,
+      "war~victory": 0.664961040019989,
+      "love~friendship": 0.6942470073699951,
+      "prince~princess": 0.3557092845439911,
+      "battle~soldier": 0.28584229946136475
+     },
+     "analogy_top1": 0.2955,
+     "analogy_top5": 0.4924,
+     "lexical_top1": 0.2333,
+     "base_c_top1": 0.0909,
+     "base_c_top5": 0.5,
+     "queen_rank": 14,
+     "kmw_top5": [
+      "rome",
+      "gérard",
+      "zhilínski",
+      "bravest",
+      "les"
+     ],
+     "neighbors": {
+      "war": [
+       "oldenburg",
+       "campaign",
+       "discussion",
+       "minister",
+       "wars",
+       "council",
+       "progress",
+       "victory",
+       "committee",
+       "describing"
+      ],
+      "peace": [
+       "solution",
+       "difficulties",
+       "consolation",
+       "doubted",
+       "improvement",
+       "hope",
+       "faith",
+       "readiness",
+       "sufficient",
+       "attempt"
+      ],
+      "love": [
+       "friendship",
+       "loves",
+       "pity",
+       "loved",
+       "earthly",
+       "hate",
+       "bliss",
+       "affection",
+       "madly",
+       "loving"
+      ],
+      "prince": [
+       "andrew",
+       "bolkónski",
+       "dmítrich",
+       "reluctantly",
+       "vasíli",
+       "tutor",
+       "politely",
+       "kurágin",
+       "ironically",
+       "coldly"
+      ],
+      "emperor": [
+       "tsarévich",
+       "alexander",
+       "balashëv",
+       "duke",
+       "sovereign",
+       "delivered",
+       "imperial",
+       "bennigsen",
+       "latter",
+       "mack"
+      ],
+      "soldier": [
+       "frenchman",
+       "newcomer",
+       "englishman",
+       "sergeant",
+       "timókhin",
+       "lázarev",
+       "lad",
+       "accountant",
+       "gunner",
+       "dragoon"
+      ],
+      "moscow": [
+       "smolénsk",
+       "boguchárovo",
+       "petersburg",
+       "vílna",
+       "town",
+       "ryazán",
+       "city",
+       "abandonment",
+       "vyázma",
+       "november"
+      ],
+      "napoleon": [
+       "davout",
+       "murat",
+       "alexander",
+       "balashëv",
+       "marshals",
+       "kutúzov",
+       "paulucci",
+       "rescript",
+       "personally",
+       "bonaparte"
+      ]
+     },
+     "war_top1": "oldenburg"
+    },
+    {
+     "seed": 3,
+     "vocab": 6581,
+     "train_seconds": 13.32,
+     "sims": {
+      "war~peace": 0.6044315695762634,
+      "war~victory": 0.6326473355293274,
+      "love~friendship": 0.6800632476806641,
+      "prince~princess": 0.37840306758880615,
+      "battle~soldier": 0.191560298204422
+     },
+     "analogy_top1": 0.2803,
+     "analogy_top5": 0.447,
+     "lexical_top1": 0.1667,
+     "base_c_top1": 0.0833,
+     "base_c_top5": 0.4167,
+     "queen_rank": 9,
+     "kmw_top5": [
+      "rome",
+      "jesus",
+      "naples",
+      "zat",
+      "au"
+     ],
+     "neighbors": {
+      "war": [
+       "oldenburg",
+       "campaign",
+       "revolution",
+       "minister",
+       "progress",
+       "sovereigns",
+       "describing",
+       "discussion",
+       "political",
+       "committee"
+      ],
+      "peace": [
+       "definite",
+       "difficulties",
+       "application",
+       "problem",
+       "improvement",
+       "independent",
+       "consolation",
+       "hope",
+       "solution",
+       "rejoicing"
+      ],
+      "love": [
+       "earthly",
+       "friendship",
+       "charm",
+       "pity",
+       "bliss",
+       "madly",
+       "christian",
+       "sorrow",
+       "loved",
+       "thee"
+      ],
+      "prince": [
+       "andrew",
+       "bolkónski",
+       "dmítrich",
+       "speránski",
+       "kurágin",
+       "vasíli",
+       "coldly",
+       "doctor",
+       "dessalles",
+       "daily"
+      ],
+      "emperor": [
+       "balashëv",
+       "alexander",
+       "imperial",
+       "tsarévich",
+       "kutúzov",
+       "sovereign",
+       "davout",
+       "duke",
+       "bennigsen",
+       "report"
+      ],
+      "soldier": [
+       "lad",
+       "hussar",
+       "timókhin",
+       "officer",
+       "newcomer",
+       "frenchman",
+       "lázarev",
+       "sergeant",
+       "gunner",
+       "servant"
+      ],
+      "moscow": [
+       "petersburg",
+       "town",
+       "abandonment",
+       "vílna",
+       "smolénsk",
+       "boguchárovo",
+       "orël",
+       "ryazán",
+       "vyázma",
+       "estate"
+      ],
+      "napoleon": [
+       "davout",
+       "kutúzov",
+       "alexander",
+       "balashëv",
+       "murat",
+       "paulucci",
+       "bagratión",
+       "bonaparte",
+       "marshals",
+       "junction"
+      ]
+     },
+     "war_top1": "oldenburg"
+    },
+    {
+     "seed": 4,
+     "vocab": 6581,
+     "train_seconds": 13.25,
+     "sims": {
+      "war~peace": 0.6308886408805847,
+      "war~victory": 0.626043975353241,
+      "love~friendship": 0.6916413903236389,
+      "prince~princess": 0.315608948469162,
+      "battle~soldier": 0.2794996201992035
+     },
+     "analogy_top1": 0.3409,
+     "analogy_top5": 0.5606,
+     "lexical_top1": 0.2444,
+     "base_c_top1": 0.1742,
+     "base_c_top5": 0.5833,
+     "queen_rank": 5,
+     "kmw_top5": [
+      "rome",
+      "une",
+      "gérard",
+      "mr",
+      "queen"
+     ],
+     "neighbors": {
+      "war": [
+       "oldenburg",
+       "revolution",
+       "sovereigns",
+       "minister",
+       "progress",
+       "campaign",
+       "discussion",
+       "acting",
+       "maneuver",
+       "jena"
+      ],
+      "peace": [
+       "difficulties",
+       "solution",
+       "consolation",
+       "independent",
+       "improvement",
+       "problem",
+       "freemason",
+       "perfect",
+       "discovered",
+       "england"
+      ],
+      "love": [
+       "earthly",
+       "friendship",
+       "pity",
+       "hate",
+       "loves",
+       "thee",
+       "loved",
+       "loving",
+       "prayed",
+       "bliss"
+      ],
+      "prince": [
+       "bolkónski",
+       "andrew",
+       "dmítrich",
+       "reluctantly",
+       "vasíli",
+       "kurágin",
+       "chernýshev",
+       "coldly",
+       "ironically",
+       "politely"
+      ],
+      "emperor": [
+       "balashëv",
+       "alexander",
+       "tsarévich",
+       "duke",
+       "arakchéev",
+       "francis",
+       "mack",
+       "tsar",
+       "kutúzov",
+       "sovereign"
+      ],
+      "soldier": [
+       "newcomer",
+       "frenchman",
+       "lad",
+       "hussar",
+       "lázarev",
+       "officer",
+       "sergeant",
+       "timókhin",
+       "milorádovich",
+       "borzoi"
+      ],
+      "moscow": [
+       "town",
+       "petersburg",
+       "boguchárovo",
+       "vílna",
+       "orël",
+       "ryazán",
+       "headquarters",
+       "abandonment",
+       "smolénsk",
+       "vyázma"
+      ],
+      "napoleon": [
+       "davout",
+       "alexander",
+       "murat",
+       "kutúzov",
+       "paulucci",
+       "advance",
+       "balashëv",
+       "bagratión",
+       "marshals",
+       "division"
+      ]
+     },
+     "war_top1": "oldenburg"
+    },
+    {
+     "seed": 5,
+     "vocab": 6581,
+     "train_seconds": 13.36,
+     "sims": {
+      "war~peace": 0.6419008374214172,
+      "war~victory": 0.6192581057548523,
+      "love~friendship": 0.6534515023231506,
+      "prince~princess": 0.37643951177597046,
+      "battle~soldier": 0.1841285228729248
+     },
+     "analogy_top1": 0.3485,
+     "analogy_top5": 0.5227,
+     "lexical_top1": 0.2556,
+     "base_c_top1": 0.1818,
+     "base_c_top5": 0.5,
+     "queen_rank": 6,
+     "kmw_top5": [
+      "des",
+      "les",
+      "gérard",
+      "du",
+      "jesus"
+     ],
+     "neighbors": {
+      "war": [
+       "oldenburg",
+       "campaign",
+       "sovereigns",
+       "progress",
+       "minister",
+       "wars",
+       "council",
+       "cabinet",
+       "frontiers",
+       "nobility"
+      ],
+      "peace": [
+       "consolation",
+       "mortal",
+       "independent",
+       "application",
+       "solution",
+       "relief",
+       "intervention",
+       "difficulties",
+       "cause",
+       "problem"
+      ],
+      "love": [
+       "earthly",
+       "bliss",
+       "loved",
+       "prayed",
+       "christian",
+       "loves",
+       "friendship",
+       "madly",
+       "romantic",
+       "pity"
+      ],
+      "prince": [
+       "andrew",
+       "bolkónski",
+       "dmítrich",
+       "vasíli",
+       "ironically",
+       "politely",
+       "dessalles",
+       "weyrother",
+       "chernýshev",
+       "ironical"
+      ],
+      "emperor": [
+       "balashëv",
+       "alexander",
+       "sovereign",
+       "duke",
+       "majesty",
+       "imperial",
+       "latter",
+       "tsarévich",
+       "delivered",
+       "mack"
+      ],
+      "soldier": [
+       "frenchman",
+       "lad",
+       "timókhin",
+       "hussar",
+       "rugáy",
+       "dragoon",
+       "borzoi",
+       "milorádovich",
+       "officer",
+       "newcomer"
+      ],
+      "moscow": [
+       "town",
+       "smolénsk",
+       "boguchárovo",
+       "vílna",
+       "petersburg",
+       "ryazán",
+       "city",
+       "estate",
+       "summer",
+       "vyázma"
+      ],
+      "napoleon": [
+       "kutúzov",
+       "davout",
+       "alexander",
+       "murat",
+       "paulucci",
+       "bonaparte",
+       "bagratión",
+       "balashëv",
+       "inactive",
+       "plátov"
+      ]
+     },
+     "war_top1": "oldenburg"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "date": "2026-11-28",
+  "gensim": "4.4.0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "python": "3.13.18",
+  "pythonhashseed": "0",
+  "fixed_params": {
+   "window": 5,
+   "min_count": 5,
+   "negative": 5,
+   "workers": 1
+  },
+  "lines": 50797,
+  "tokens": 553334,
+  "note": "seed 42 is the notebook reference; Jaccard is over all pairs of seeds; SD is sample SD (n-1)"
+ }
+}
