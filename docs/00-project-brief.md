@@ -31,7 +31,7 @@ These features map one-to-one onto notebook STEPs 6 to 10, so the app matches wh
   the cosine math (`04-architecture.md`).
 - **Small payload.** There are about 6.6K vocabulary words × 100 dimensions. That is about 2.6 MB as float32, or about
   0.66 MB as int8. Easy to serve.
-- **No LLM feature** (owner decision, 2026-11-27). No Claude API calls, no API keys, and no Netlify Functions in scope.
+- **One Claude feature, server-side only** (owner decision 2026-11-28, replacing the 2026-11-27 "no LLM" decision): "Explain this score" in the Compare view calls Claude from the Netlify Function `netlify/functions/explain.ts`. The key comes from the `ANTHROPIC_API_KEY` environment variable in Netlify and never reaches the browser (`09-claude-api-integration.md`).
 - **Decisions are recorded** in `11-risks-and-open-questions.md`: primary ICP = students (A); React; Netlify team Digitalbuilder2026;
   ship both the Classroom and Cleaned models.
 - **Reproducible.** Keep `seed=42` and `workers=1` (as in the notebook), and pin package versions.
@@ -40,11 +40,11 @@ These features map one-to-one onto notebook STEPs 6 to 10, so the app matches wh
 - **Licensing.** The text is public domain in the US. Strip the Project Gutenberg header and footer, and any "Project
   Gutenberg" branding, from anything we redistribute, or keep the full license intact (`11-risks…` R5).
 
-## Definition of done
-- [ ] ICP doc approved by the owner
-- [ ] Claude Design prototype approved, then handed off to Claude Code
-- [ ] Repo on GitHub with app, pipeline, docs, and CI; `main` is green
-- [ ] Netlify production URL live, with deploy previews on PRs
-- [ ] NLP enhancement live: character co-occurrence network + emotion arc (v1.1), then semantic passage search (v1.2), see `08`
-- [ ] Lighthouse: Performance ≥ 90 and Accessibility ≥ 95 on mobile; works at 360 px width
-- [ ] README explains the model, its limits, and how to retrain
+## Definition of done (status checked 2026-11-28, v1 build)
+- [x] ICP doc approved by the owner. The owner chose segment A (students) as primary, with C through the character network, on 2026-11-27.
+- [ ] Claude Design prototype approved, then handed off to Claude Code. **Not done.** The v1 UI was designed and built directly in Claude Code; the prompt pack in `03` is still available if the owner wants a Claude Design pass.
+- [x] Repo on GitHub with app, pipeline, docs and CI (`.github/workflows/ci.yml`). Everything passes locally: 20 unit, 20 end-to-end (desktop and 360 px) and 8 pipeline tests. The first CI run on GitHub confirms "`main` is green".
+- [ ] Netlify production URL live, with deploy previews on PRs. **Owner step:** follow the step-by-step guide in `README.md`, which covers importing the repo in team Digitalbuilder2026 and setting `ANTHROPIC_API_KEY`.
+- [ ] NLP enhancement live. **v1.1 is built:** the character co-occurrence network (45 characters, spoiler-safe Book slider) and the emotion arc (365 chapters). **v1.2 (semantic passage search) is not built yet.**
+- [x] Lighthouse mobile on the home page: Performance 91, Accessibility 100, Best Practices 100, SEO 100. Characters 95 and Emotion 96. Every view works at 360 px with no horizontal scroll. Note: views that need the 2.6 MB vector file before their first paint (Compare, Analogy, Map, Epoch lab) score about 73 on Lighthouse's simulated slow 4G; Accessibility is 100 on all of them.
+- [x] The README explains the model, its limits, how to retrain, and how to deploy.

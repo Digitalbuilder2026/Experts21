@@ -5,7 +5,7 @@ description: "Security for a static site and its supply chain: CSP and headers, 
 
 # Security hardening
 
-## Threat model (static site, no backend, no LLM)
+## Threat model (static site + one Netlify Function that calls Claude)
 The risks are supply chain (npm/pip packages), XSS through rendered corpus text or URL params, leaked tokens in CI, and a defaced deploy through a compromised GitHub account.
 
 ## Controls

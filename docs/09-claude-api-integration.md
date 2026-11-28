@@ -1,7 +1,7 @@
-# 09: LLM Feature (Claude API via Netlify Function): NOT IN SCOPE
+# 09: Claude Feature ("Explain this score") via a Netlify Function: BUILT
 
-> **Owner decision (2026-11-27): do not ship an LLM feature.** This file is kept only as reference in case that decision is revisited.
-> No agent should build anything in it.
+> **Owner decision (2026-11-28): build it.** It's implemented in `netlify/functions/explain.ts` (the entry point) and `netlify/lib/explain-core.ts` (the logic, unit-tested in `tests/unit/explain.test.ts`).
+> The key comes only from the `ANTHROPIC_API_KEY` environment variable in Netlify. The design below is what was built; the code is the source of truth.
 
 Use this only for roadmap items such as "Explain this result" or "Ask the book" (`08` #7). The core app needs no LLM.
 

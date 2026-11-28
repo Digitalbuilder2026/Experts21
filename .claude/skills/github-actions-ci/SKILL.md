@@ -15,5 +15,5 @@ Steps: checkout → `actions/setup-python` (3.12, pip cache) → `pip install -r
 
 ## Rules
 - `permissions:` least privilege (`contents: read`; add `pull-requests: write` only to the data workflow).
-- Pin action major versions; no secrets needed (there's no LLM). Never echo tokens.
+- Pin action major versions; CI needs no secrets (the explain function is tested with a fake Claude client). Never echo tokens.
 - Cache pip and npm; set a timeout of 30 minutes or less per job.

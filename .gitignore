@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.netlify/
+test-results/
+playwright-report/
+*.model
+*.npy
+.env
+.env.*
+__pycache__/
+.pytest_cache/

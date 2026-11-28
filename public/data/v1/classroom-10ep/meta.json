@@ -1,0 +1,24 @@
+{
+ "name": "classroom-10ep",
+ "n": 6581,
+ "dim": 100,
+ "dtype": "float32-le",
+ "normalized": true,
+ "params": {
+  "vector_size": 100,
+  "window": 5,
+  "min_count": 5,
+  "sg": 1,
+  "negative": 5,
+  "workers": 1,
+  "seed": 42,
+  "epochs": 10
+ },
+ "corpus_tokens": 553334,
+ "versions": {
+  "gensim": "4.4.0",
+  "numpy": "2.5.5"
+ },
+ "corpus": "same as classroom",
+ "lines": 50797
+}

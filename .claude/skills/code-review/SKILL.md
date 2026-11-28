@@ -8,7 +8,7 @@ description: "Review pull requests for correctness, data-contract compliance, se
 ## Order of checks
 1. **Correctness:** does it do what the PR says? Look for edge cases (word not in the vocab, empty set, accents, the Classroom vs Cleaned switch).
 2. **Contracts:** data paths, schema and URL params match `data-contract-design` and `react-vite-typescript`.
-3. **Owner decisions:** no LLM or API key code; React; static-first (no runtime Python).
+3. **Owner decisions:** Claude calls only inside `netlify/` (never in `src/`); React; static-first (no runtime Python).
 4. **Tests:** new logic has tests; parity tests are untouched or still pass.
 5. **Security:** no secrets; no `dangerouslySetInnerHTML` with corpus text (escape it); dependencies are reasonable.
 6. **Accessibility and performance:** obvious regressions.

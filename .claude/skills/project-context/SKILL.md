@@ -16,7 +16,7 @@ description: "Project context for the War & Peace Word Atlas: where the facts, c
 - **Owner decisions:**
   - primary ICP = intro-NLP students (A); Tolstoy readers (C) are reached through the character network;
   - enhancement = character network + emotion arc (v1.1), then semantic passage search (v1.2);
-  - **no LLM feature** (no Claude API, no API keys, no Netlify Functions);
+  - one Claude feature, "Explain this score", runs only in a Netlify Function (`netlify/functions/explain.ts`) with `ANTHROPIC_API_KEY` from Netlify's environment, never in the browser (owner decision 2026-11-28, reversing the 2026-11-27 "no LLM" decision);
   - React + Vite + TypeScript;
   - ship **both** the Classroom (notebook-exact) model and the Cleaned model.
 - Architecture: **static-first**. Python runs only offline (pipeline); the browser does the vector math. Netlify Functions can't run Python.

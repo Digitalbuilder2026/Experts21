@@ -5,10 +5,10 @@ A project to turn a Word2Vec notebook trained on Tolstoy's *War and Peace* (Proj
 **ICP → Claude Design UI → Claude Code → GitHub (`main`) → Netlify (team Digitalbuilder2026) → NLP enhancement.**
 Research and decisions live in `docs/` (start at `docs/README.md` and `docs/00-project-brief.md`).
 
-## Owner decisions (2026-11-27; see `docs/11`)
+## Owner decisions (2026-11-27 and 2026-11-28; see `docs/11`)
 - Primary ICP: intro-NLP students. Tolstoy readers are served through the character network.
 - NLP deliverable: character network + emotion arc (v1.1), then semantic passage search (v1.2).
-- **No LLM feature.** No Claude API calls, API keys or Netlify Functions in the product.
+- **One Claude feature** (decided 2026-11-28): "Explain this score" calls Claude from the Netlify Function `netlify/functions/explain.ts`; `ANTHROPIC_API_KEY` lives only in Netlify's environment, never in the browser or the repo.
 - React + Vite + TypeScript; static-first (Python runs only offline, in `pipeline/`).
 - Ship both the **Classroom** (notebook-exact) and the **Cleaned** Word2Vec models.
 
@@ -29,7 +29,7 @@ The full roster, skills per agent and skill matrix are in `docs/expert-roster.md
 - `dh-methodologist`, **Elias** (Advisory, sonnet): Keeps the 'distant reading' methods sound and reproducible, and writes the methods rationale for the Methods page.
 
 **Technical**
-- `software-architect`, **Kenji** (Core, opus): Owns the static-first architecture, the data contract and the cross-agent technical decisions (React + Vite + TS, no runtime Python, no LLM).
+- `software-architect`, **Kenji** (Core, opus): Owns the static-first architecture, the data contract and the cross-agent technical decisions (React + Vite + TS, no runtime Python, Claude only server-side).
 - `nlp-scientist`, **Amara** (Core, sonnet): Designs and evaluates the NLP: Word2Vec Classroom vs Cleaned models, the character network (NER), the emotion arc and semantic search.
 - `ml-pipeline-engineer`, **Diego** (Core, sonnet): Builds the deterministic Python pipeline `pipeline/build_assets.py` that turns pg2600.txt into versioned web artifacts and parity fixtures.
 - `search-engineer`, **Lena** (Core, sonnet): Builds the 'Why?' passage index and v1.2 semantic passage search (sentence embeddings + Transformers.js).
@@ -92,7 +92,13 @@ Example prompts are in `docs/how-to-talk-to-your-experts.md`.
 - No secrets in the repo. Legal and finance agents give planning guidance, not professional advice.
 - Keep `docs/expert-roster.md`, `docs/agent-brains.md`, `CLAUDE.md`, `knowledge/` and `.claude/` in sync; `scripts/validate_team.py` must pass.
 
-## Commands (once the app exists; see `docs/04`–`07`)
-- App: `npm run dev`, `npm run build`, `npm run test`, `npm run e2e`
+## The app (v1, built 2026-11-28)
+- `src/`: React + Vite + TypeScript app (views in `src/views/`, vector math in `src/lib/vectors.ts`, tested for parity with gensim).
+- `netlify/functions/explain.ts` + `netlify/lib/explain-core.ts`: the only server code; calls Claude with `ANTHROPIC_API_KEY`.
+- `public/data/v1/`: generated data (contract in `public/data/v1/schema.md`); `pipeline/build_assets.py` builds it.
+- Deploy steps: `README.md`. Netlify reads `netlify.toml`; the only setting to add in Netlify is `ANTHROPIC_API_KEY`.
+
+## Commands
+- App: `npm run dev`, `npm run build`, `npm run test`, `npm run e2e` (after a build)
 - Data: `PYTHONHASHSEED=0 python pipeline/build_assets.py`, then `pytest pipeline/tests`
 - Team check: `python3 scripts/validate_team.py`

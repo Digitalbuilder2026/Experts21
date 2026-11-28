@@ -1,4 +1,7 @@
-# Pinned versions used for the 2026-11-28 ablation (pipeline/experiments)
+# Offline data pipeline (pipeline/build_assets.py) and its tests. Versions used for the committed data.
 gensim==4.4.0
 numpy==2.5.5
 scipy==1.18.1
+PyYAML==6.0.4
+vaderSentiment==3.3.2
+pytest==9.2.0

@@ -24,5 +24,5 @@ src/
 - Lazy-load heavy views with `React.lazy` (Characters, Emotion, Search). Load the data per view, not at startup.
 - Data fetches go through a single `lib/data.ts` that caches by URL and versions by `v{N}`.
 - Accent-insensitive search: normalize input with NFD and strip marks, then match `vocab.w`. Display `vocab.display`.
-- No secrets and no `VITE_*` variables holding secrets. There is no backend and no LLM.
+- No secrets and no `VITE_*` variables holding secrets. The only backend is `/api/explain`; the browser never sees `ANTHROPIC_API_KEY` (a unit test fails if `src/` mentions it).
 - Scripts: `npm run dev`, `npm run build` (→ `dist/`), `npm run test` (Vitest), `npm run e2e` (Playwright).

@@ -55,6 +55,6 @@ war~peace, the analogy, and frequencies. The TS implementation must match the sc
 /data/raw         pg2600.txt (or a download script, see the R5 license note)
 /public/data      generated artifacts (committed, or built in CI)
 /src              app (components/, lib/vectors.ts, lib/analogy.ts, workers/)
-/netlify/functions  TS functions (optional LLM features)
+/netlify/functions  explain.ts: the only server code (calls Claude with ANTHROPIC_API_KEY)
 /tests            vitest + playwright
 ```

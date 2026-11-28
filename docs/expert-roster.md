@@ -4,10 +4,10 @@ This is the full set of experts a consultant needs to advise on, and build, the 
 Every role below exists as a Claude Code project subagent in `.claude/agents/<agent>.md`, and every skill as a project skill in
 `.claude/skills/<skill>/SKILL.md`. Each agent preloads its skills through the `skills:` frontmatter field. How to use the team: `CLAUDE.md`.
 
-It reflects the owner decisions of 2026-11-27 (`docs/11-risks-and-open-questions.md`):
+It reflects the owner decisions of 2026-11-27 and 2026-11-28 (`docs/11-risks-and-open-questions.md`):
 - primary ICP = intro-NLP students, with Tolstoy readers reached through the character network;
 - enhancement = character network + emotion arc, then semantic search;
-- **no LLM feature**, so there is no prompt-engineering or LLM-ops role, and Claude usage is only a cost line for finance-analyst;
+- one Claude feature ("Explain this score") behind a Netlify Function, decided 2026-11-28; it is small, so no separate LLM-ops role; its API cost is a line for finance-analyst;
 - React; Netlify team **Digitalbuilder2026**; ship both the Classroom and Cleaned models.
 
 Brains (models), personas and knowledge folders for every agent: `docs/agent-brains.md`.
@@ -43,7 +43,7 @@ Two coordination agents sit on top: **orchestrator** (any question → combined 
 
 | ID | Agent | Role | Tier | Job description | Key docs |
 |---|---|---|---|---|---|
-| A07 | `software-architect` | **Software Architect** | Core | Owns the static-first architecture, the data contract and the cross-agent technical decisions (React + Vite + TS, no runtime Python, no LLM). | 04, 06 |
+| A07 | `software-architect` | **Software Architect** | Core | Owns the static-first architecture, the data contract and the cross-agent technical decisions (React + Vite + TS, no runtime Python, Claude only server-side). | 04, 06 |
 | A08 | `nlp-scientist` | **NLP / Computational Linguistics Scientist** | Core | Designs and evaluates the NLP: Word2Vec Classroom vs Cleaned models, the character network (NER), the emotion arc and semantic search. | 01, 05, 08 |
 | A09 | `ml-pipeline-engineer` | **ML / Data Pipeline Engineer** | Core | Builds the deterministic Python pipeline `pipeline/build_assets.py` that turns pg2600.txt into versioned web artifacts and parity fixtures. | 05, 04 |
 | A10 | `search-engineer` | **Search & Retrieval Engineer** | Core | Builds the 'Why?' passage index and v1.2 semantic passage search (sentence embeddings + Transformers.js). | 04, 08 |

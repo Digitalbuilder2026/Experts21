@@ -9,7 +9,7 @@ description: "Score and sequence features by value \u00f7 effort (RICE), manage 
 - **v1.0:** notebook features (neighbors, compare, analogy, map + heatmap, word card, epoch lab) + "Why?" evidence passages.
 - **v1.1 (the NLP deliverable):** character co-occurrence network by Book + emotion arc across the 365 chapters.
 - **v1.2:** semantic passage search (MiniLM + Transformers.js).
-- **Out of scope:** any LLM feature ("Ask the book", `/api/explain`).
+- **Built (owner decision 2026-11-28):** "Explain this score" in the Compare view via `/api/explain` (Netlify Function). "Ask the book" (RAG chat) stays out of scope.
 
 ## RICE scoring
 `score = Reach × Impact × Confidence ÷ Effort`

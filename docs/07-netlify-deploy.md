@@ -43,7 +43,7 @@ Other notes:
 ```
 Use versioned data paths (`/data/v1/…`) so the immutable cache is safe.
 
-## 3. Functions (not needed: the owner decided against an LLM feature; kept for reference)
+## 3. Functions (one function: `/api/explain`, which calls Claude; owner decision 2026-11-28)
 - Languages: **TypeScript, JavaScript and Go only**. The default directory is `netlify/functions/`. The modern signature is
   `export default async (req: Request, context: Context) => Response`, with `export const config: Config = { path: "/api/explain" }`.
 - Environment variables: set them in the Netlify UI, CLI (`netlify env:set ANTHROPIC_API_KEY …`) or API, and read them with `process.env`. Mark them as secret, and scope them to Functions.

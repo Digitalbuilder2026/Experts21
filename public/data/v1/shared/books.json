@@ -1,0 +1,138 @@
+[
+ {
+  "id": 0,
+  "title": "Book One",
+  "heading": "BOOK ONE: 1805",
+  "years": "1805",
+  "chapters": 28,
+  "firstSentence": 0
+ },
+ {
+  "id": 1,
+  "title": "Book Two",
+  "heading": "BOOK TWO: 1805",
+  "years": "1805",
+  "chapters": 21,
+  "firstSentence": 2921
+ },
+ {
+  "id": 2,
+  "title": "Book Three",
+  "heading": "BOOK THREE: 1805",
+  "years": "1805",
+  "chapters": 19,
+  "firstSentence": 5371
+ },
+ {
+  "id": 3,
+  "title": "Book Four",
+  "heading": "BOOK FOUR: 1806",
+  "years": "1806",
+  "chapters": 16,
+  "firstSentence": 7748
+ },
+ {
+  "id": 4,
+  "title": "Book Five",
+  "heading": "BOOK FIVE: 1806 - 07",
+  "years": "1806 - 07",
+  "chapters": 22,
+  "firstSentence": 9251
+ },
+ {
+  "id": 5,
+  "title": "Book Six",
+  "heading": "BOOK SIX: 1808 - 10",
+  "years": "1808 - 10",
+  "chapters": 26,
+  "firstSentence": 11080
+ },
+ {
+  "id": 6,
+  "title": "Book Seven",
+  "heading": "BOOK SEVEN: 1810 - 11",
+  "years": "1810 - 11",
+  "chapters": 13,
+  "firstSentence": 12839
+ },
+ {
+  "id": 7,
+  "title": "Book Eight",
+  "heading": "BOOK EIGHT: 1811 - 12",
+  "years": "1811 - 12",
+  "chapters": 22,
+  "firstSentence": 14144
+ },
+ {
+  "id": 8,
+  "title": "Book Nine",
+  "heading": "BOOK NINE: 1812",
+  "years": "1812",
+  "chapters": 23,
+  "firstSentence": 16074
+ },
+ {
+  "id": 9,
+  "title": "Book Ten",
+  "heading": "BOOK TEN: 1812",
+  "years": "1812",
+  "chapters": 39,
+  "firstSentence": 17725
+ },
+ {
+  "id": 10,
+  "title": "Book Eleven",
+  "heading": "BOOK ELEVEN: 1812",
+  "years": "1812",
+  "chapters": 34,
+  "firstSentence": 21188
+ },
+ {
+  "id": 11,
+  "title": "Book Twelve",
+  "heading": "BOOK TWELVE: 1812",
+  "years": "1812",
+  "chapters": 16,
+  "firstSentence": 24055
+ },
+ {
+  "id": 12,
+  "title": "Book Thirteen",
+  "heading": "BOOK THIRTEEN: 1812",
+  "years": "1812",
+  "chapters": 19,
+  "firstSentence": 25287
+ },
+ {
+  "id": 13,
+  "title": "Book Fourteen",
+  "heading": "BOOK FOURTEEN: 1812",
+  "years": "1812",
+  "chapters": 19,
+  "firstSentence": 26192
+ },
+ {
+  "id": 14,
+  "title": "Book Fifteen",
+  "heading": "BOOK FIFTEEN: 1812 - 13",
+  "years": "1812 - 13",
+  "chapters": 20,
+  "firstSentence": 27282
+ },
+ {
+  "id": 15,
+  "title": "First Epilogue",
+  "heading": "FIRST EPILOGUE: 1813 - 20",
+  "years": "1813 - 20",
+  "chapters": 16,
+  "firstSentence": 28580
+ },
+ {
+  "id": 16,
+  "title": "Second Epilogue",
+  "heading": "SECOND EPILOGUE",
+  "years": "",
+  "chapters": 12,
+  "firstSentence": 29819
+ }
+]

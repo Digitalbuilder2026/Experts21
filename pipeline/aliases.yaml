@@ -1,0 +1,59 @@
+# Character aliases for the character co-occurrence network.
+# Drafted by tolstoy-expert (Sasha), 2026-11-28; every alias verified by case-sensitive grep on data/raw/pg2600.txt.
+# Matching: case-sensitive, whole phrase, LONGEST MATCH WINS (required: "Nicholas" is inside "Prince Nicholas", "Little Nicholas").
+# Not used on purpose (ambiguous): bare "Mary", "Márya", "Princess", "the princess", "the countess", "Vasíli", "Tíkhon", "Andréy",
+# "Bolkónski", "Rostóv", "Kurágin", "the Emperor". Known risks are listed in docs/methods-draft.md.
+characters:
+  # Bezúkhov
+  - {id: pierre, label: Pierre, group: Bezúkhov, historical: false, aliases: ["Pierre", "Bezúkhov", "Count Bezúkhov", "Peter Kirílovich", "Peter Kirílych", "Count Peter Kirílovich", "Count Peter Kirílych"]}
+  # Rostóv
+  - {id: natasha, label: Natásha, group: Rostóv, historical: false, aliases: ["Natásha", "Natalie", "Natalie Rostóva"]}
+  - {id: nicholas, label: Nicholas Rostóv, group: Rostóv, historical: false, aliases: ["Nicholas", "Nicholas Rostóv", "Nikólenka", "Count Nicholas"]}
+  - {id: sonya, label: Sónya, group: Rostóv, historical: false, aliases: ["Sónya"]}
+  - {id: petya, label: Pétya, group: Rostóv, historical: false, aliases: ["Pétya"]}
+  - {id: vera, label: Véra, group: Rostóv, historical: false, aliases: ["Véra"]}
+  - {id: ilya-rostov, label: Count Ilyá Rostóv, group: Rostóv, historical: false, aliases: ["Ilyá Rostóv", "Count Rostóv", "Ilyá Andréevich", "the old count", "The old count"]}
+  - {id: countess-rostova, label: Countess Rostóva, group: Rostóv, historical: false, aliases: ["Countess Rostóva", "the old countess", "The old countess"]}
+  - {id: berg, label: Berg, group: other, historical: false, aliases: ["Berg"]}
+  # Bolkónski
+  - {id: andrew, label: Prince Andrew, group: Bolkónski, historical: false, aliases: ["Prince Andrew", "Andrew", "Prince Andrew Bolkónski", "Andrew Bolkónski", "Andrew Nikoláevich"]}
+  - {id: mary, label: Princess Mary, group: Bolkónski, historical: false, aliases: ["Princess Mary", "Countess Mary", "Mary Nikoláevna", "Mary Bolkónskaya"]}
+  - {id: old-prince, label: Old Prince Bolkónski, group: Bolkónski, historical: false, aliases: ["the old prince", "The old prince", "old Prince Bolkónski", "Old Prince Bolkónski", "Prince Nicholas Bolkónski", "Old Prince Nicholas Bolkónski", "Prince Nicholas Andréevich", "Prince Nicholas"]}
+  - {id: lise, label: Lise, group: Bolkónski, historical: false, aliases: ["Lise", "the little princess", "The little princess"]}
+  - {id: little-nicholas, label: Little Nicholas, group: Bolkónski, historical: false, aliases: ["Little Nicholas", "young Nicholas Bolkónski", "little Prince Nicholas", "baby Prince Nicholas"]}
+  - {id: bourienne, label: Mlle Bourienne, group: other, historical: false, aliases: ["Mademoiselle Bourienne", "Bourienne"]}
+  - {id: alpatych, label: Alpátych, group: other, historical: false, aliases: ["Alpátych"]}
+  # Kurágin
+  - {id: helene, label: Hélène, group: Kurágin, historical: false, aliases: ["Hélène", "Princess Hélène", "Countess Hélène"]}
+  - {id: anatole, label: Anatole, group: Kurágin, historical: false, aliases: ["Anatole", "Prince Anatole"]}
+  - {id: vasili, label: Prince Vasíli, group: Kurágin, historical: false, aliases: ["Prince Vasíli"]}
+  - {id: hippolyte, label: Hippolyte, group: Kurágin, historical: false, aliases: ["Hippolyte", "Prince Hippolyte"]}
+  # Drubetskóy
+  - {id: boris, label: Borís, group: Drubetskóy, historical: false, aliases: ["Borís", "Drubetskóy", "Borís Drubetskóy"]}
+  - {id: anna-mikhaylovna, label: Anna Mikháylovna, group: Drubetskóy, historical: false, aliases: ["Anna Mikháylovna", "Princess Drubetskáya"]}
+  # military (fictional)
+  - {id: dolokhov, label: Dólokhov, group: military, historical: false, aliases: ["Dólokhov"]}
+  - {id: denisov, label: Denísov, group: military, historical: false, aliases: ["Denísov", "Vasíli Dmítrich"]}
+  - {id: tushin, label: Túshin, group: military, historical: false, aliases: ["Túshin"]}
+  - {id: timokhin, label: Timókhin, group: military, historical: false, aliases: ["Timókhin"]}
+  - {id: nesvitski, label: Nesvítski, group: military, historical: false, aliases: ["Nesvítski"]}
+  - {id: zherkov, label: Zherkóv, group: military, historical: false, aliases: ["Zherkóv"]}
+  # society and others
+  - {id: anna-pavlovna, label: Anna Pávlovna, group: other, historical: false, aliases: ["Anna Pávlovna", "Anna Pávlovna Schérer", "Schérer"]}
+  - {id: julie, label: Julie Karágina, group: other, historical: false, aliases: ["Julie", "Julie Karágina"]}
+  - {id: bilibin, label: Bilíbin, group: other, historical: false, aliases: ["Bilíbin"]}
+  - {id: marya-dmitrievna, label: Márya Dmítrievna, group: other, historical: false, aliases: ["Márya Dmítrievna", "Akhrosímova"]}
+  - {id: karataev, label: Platón Karatáev, group: other, historical: false, aliases: ["Platón Karatáev", "Karatáev", "Platón"]}
+  - {id: bazdeev, label: Bazdéev, group: other, historical: false, aliases: ["Bazdéev", "Joseph Alexéevich"]}
+  # historical figures (depicted fictionally)
+  - {id: napoleon, label: Napoleon, group: historical, historical: true, aliases: ["Napoleon", "Bonaparte"]}
+  - {id: kutuzov, label: Kutúzov, group: historical, historical: true, aliases: ["Kutúzov"]}
+  - {id: alexander, label: Emperor Alexander, group: historical, historical: true, aliases: ["Emperor Alexander", "Alexander the First"]}
+  - {id: bagration, label: Bagratión, group: historical, historical: true, aliases: ["Bagratión", "Prince Bagratión"]}
+  - {id: speransky, label: Speránski, group: historical, historical: true, aliases: ["Speránski"]}
+  - {id: rostopchin, label: Rostopchín, group: historical, historical: true, aliases: ["Rostopchín"]}
+  - {id: murat, label: Murat, group: historical, historical: true, aliases: ["Murat"]}
+  - {id: davout, label: Davout, group: historical, historical: true, aliases: ["Davout"]}
+  - {id: barclay, label: Barclay de Tolly, group: historical, historical: true, aliases: ["Barclay de Tolly", "Barclay"]}
+  - {id: dokhturov, label: Dokhtúrov, group: historical, historical: true, aliases: ["Dokhtúrov"]}
+  - {id: weyrother, label: Weyrother, group: historical, historical: true, aliases: ["Weyrother"]}

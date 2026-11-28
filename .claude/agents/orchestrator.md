@@ -63,7 +63,7 @@ Follow the preloaded `expert-routing` skill exactly:
 - **learning-designer** (Grace): Learning-Design (Pedagogy) Expert. Makes sure the app teaches embeddings well: learning goals, explainer sequence, classroom and presenter use for instructors.
 - **tolstoy-expert** (Sasha): Tolstoy & Russian Literature Expert. Checks literary accuracy: characters and aliases, the Maude translation, Book and Epilogue structure, spoiler boundaries, and how the emotion arc is read.
 - **dh-methodologist** (Elias): Digital Humanities Methodologist. Keeps the 'distant reading' methods sound and reproducible, and writes the methods rationale for the Methods page.
-- **software-architect** (Kenji): Software Architect. Owns the static-first architecture, the data contract and the cross-agent technical decisions (React + Vite + TS, no runtime Python, no LLM).
+- **software-architect** (Kenji): Software Architect. Owns the static-first architecture, the data contract and the cross-agent technical decisions (React + Vite + TS, no runtime Python, Claude only server-side).
 - **nlp-scientist** (Amara): NLP / Computational Linguistics Scientist. Designs and evaluates the NLP: Word2Vec Classroom vs Cleaned models, the character network (NER), the emotion arc and semantic search.
 - **ml-pipeline-engineer** (Diego): ML / Data Pipeline Engineer. Builds the deterministic Python pipeline `pipeline/build_assets.py` that turns pg2600.txt into versioned web artifacts and parity fixtures.
 - **search-engineer** (Lena): Search & Retrieval Engineer. Builds the 'Why?' passage index and v1.2 semantic passage search (sentence embeddings + Transformers.js).

@@ -25,7 +25,7 @@ Research date: 2026-11-27. Product facts (Claude Design, Netlify) change quickly
 | 06 | [github-workflow.md](06-github-workflow.md) | Repo layout, branching, commits, CI with Claude Code | Everyone |
 | 07 | [netlify-deploy.md](07-netlify-deploy.md) | Netlify setup (Git, CLI, or MCP), `netlify.toml`, functions, environment variables | DevOps |
 | 08 | [nlp-enhancements.md](08-nlp-enhancements.md) | NLP features ranked, with a recommended roadmap | NLP, Product |
-| 09 | [claude-api-integration.md](09-claude-api-integration.md) | LLM feature: **not in scope** (owner decision); reference only | n/a |
+| 09 | [claude-api-integration.md](09-claude-api-integration.md) | The "Explain this score" Claude feature behind a Netlify Function: **built** (owner decision 2026-11-28) | Backend, DevOps |
 | 10 | [agent-team.md](10-agent-team.md) | Agent roster, ownership, handoffs, ready-to-use briefs | Orchestrator |
 | 11 | [risks-and-open-questions.md](11-risks-and-open-questions.md) | Risks, **owner decisions (2026-11-27)**, what is still open | Everyone |
 | 12 | [sources.md](12-sources.md) | Sources and their verification status | Everyone |

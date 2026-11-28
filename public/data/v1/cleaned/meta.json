@@ -1,0 +1,24 @@
+{
+ "name": "cleaned",
+ "n": 6510,
+ "dim": 100,
+ "dtype": "float32-le",
+ "normalized": true,
+ "params": {
+  "vector_size": 100,
+  "window": 5,
+  "min_count": 5,
+  "sg": 1,
+  "negative": 5,
+  "workers": 1,
+  "seed": 42,
+  "epochs": 5
+ },
+ "corpus_tokens": 549785,
+ "versions": {
+  "gensim": "4.4.0",
+  "numpy": "2.5.5"
+ },
+ "corpus": "book text only (no Gutenberg header/footer/TOC), sentence-split, accents folded",
+ "sentences": 29816
+}

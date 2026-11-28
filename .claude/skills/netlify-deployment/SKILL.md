@@ -9,7 +9,7 @@ description: "Deploy the Word Atlas on Netlify (team Digitalbuilder2026): Git-ba
 - **Recommended:** Git-based continuous deployment. In Netlify, Add new project → Import from GitHub → `digitalbuilder2026/experts21`, branch `main`. PRs get Deploy Previews.
 - CLI: `npx netlify@latest init` (sign-in, agent skills, MCP, link), `netlify deploy` (draft), `netlify deploy --prod`.
 - MCP: `claude mcp add --transport http netlify https://mcp.netlify.com/mcp`.
-- **No Functions** (no LLM feature) and no environment-variable secrets are needed.
+- **One Function:** `netlify/functions/explain.ts` at `/api/explain`. Its only secret is `ANTHROPIC_API_KEY` (Netlify env var, scope Functions, marked secret). Optional `CLAUDE_MODEL`.
 
 ## `netlify.toml`
 ```toml

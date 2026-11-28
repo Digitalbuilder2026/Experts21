@@ -8,7 +8,7 @@ description: "Privacy and student-data compliance (FERPA, COPPA, GDPR/CCPA): coo
 > Guidance for planning only, **not legal advice**. Flag material questions for a qualified attorney or the school's privacy office.
 
 ## Position for v1
-The app collects **no personal data**: no accounts, no forms, no cookies, no LLM. Keep it that way unless the owner decides otherwise.
+The app collects **no personal data**: no accounts, no forms, no cookies. "Explain this score" sends two vocabulary words and up to five sentences from the novel to Anthropic, never user text or identifiers. Keep it that way unless the owner decides otherwise.
 
 ## Analytics
 - Use cookieless, aggregate analytics only (e.g. Netlify Analytics, which works from server logs, or a privacy-first counter). No fingerprinting.
